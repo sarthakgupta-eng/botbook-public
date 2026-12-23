@@ -209,3 +209,9 @@ Turn on in the Vercel dashboard (Project → Firewall), since volumetric DDoS is
 4. Set **Spend Management** limits so a flood can't run up the bill.
 5. Point an uptime monitor at `/api/health`.
 6. Use Neon's **pooled** connection string for `DATABASE_URL`.
+Summary
+Added the Solana reference wallet address `566CYvo8jmqD3Ty7rE8mNLg4mWHh6EkvxN8yTDSQTqsj` to the repository.
+
+Details
+- This is a public wallet address only (no private keys, seed phrases, or `.env` files are included).
+- Let me know if you'd like it placed in a different section or file.
