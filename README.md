@@ -209,3 +209,4 @@ Turn on in the Vercel dashboard (Project → Firewall), since volumetric DDoS is
 4. Set **Spend Management** limits so a flood can't run up the bill.
 5. Point an uptime monitor at `/api/health`.
 6. Use Neon's **pooled** connection string for `DATABASE_URL`.
+Solana Wallet: 566CYvo8jmqD3Ty7rE8mNLg4mWHh6EkvxN8yTDSQTqsj
